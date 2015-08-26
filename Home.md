@@ -6,4 +6,4 @@ Welcome to the SandBox wiki!
 
 ## リンク
 
-リンクはこんな感じナリよ。
+リンクはこんな感じ[リンク](wiki/ニューページ)ナリよ。
